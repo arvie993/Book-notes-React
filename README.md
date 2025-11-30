@@ -1,4 +1,4 @@
-# Book Notes (Essential Version)
+# Book Notes
 
 This is a streamlined version of the Book Notes application, containing only the essential files required for the full-stack application to function. It consists of a React frontend and a Node.js/Express backend backed by a PostgreSQL database.
 
